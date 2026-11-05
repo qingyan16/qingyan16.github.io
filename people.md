@@ -11,3 +11,8 @@ title: People
 ### MS
 
 - Haozheng Xu (graduated in 2026)
+
+### Staff statisticians I've worked with
+
+- Ke Xu (VUMC), Senior Biostatistician
+- Brian Aldana (UCSF), Biostatistician
