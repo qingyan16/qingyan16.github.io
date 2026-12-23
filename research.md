@@ -32,7 +32,7 @@ title: Research
 - **Xiang, Q.**, Bosch, R., and Lok, J. J., 2023.  ''The survival-incorporated median versus the median in the survivors or in the always-survivors: What are we measuring? And why?'' *Statistics in Medicine*. 42(29), 5479–5490. [doi:10.1002/sim.9922](https://doi.org/10.1002/sim.9922)
 
 
-- **Xiang, Q.**, Sebastiani, P., Perls, T., Andersen, S.L., Ukraintseva, S., Thinggaard, M. and Lok, J.J., 2026. Estimating treatment effects from observational data under truncation by death using survival-incorporated quantiles. Accepted by *Biometrics*.
+- **Xiang, Q.**, Sebastiani, P., Perls, T., Andersen, S.L., Ukraintseva, S., Thinggaard, M. and Lok, J.J., 2026. Estimating treatment effects from observational data under truncation by death using survival-incorporated quantiles. Accepted by *Biometrics* <strong style="color: #1d63be; white-space: nowrap;">(with discussion)</strong>.
 
 - **Xiang, Q.**, Yuan, Y., Song, D., Wudil, U.J., Aliyu, M.H., Wester, C.W. and Shepherd, B.E., 2025. Double machine learning to estimate the effects of multiple treatments and their interactions. *arXiv* preprint arXiv:2505.12617. [doi:10.48550/arXiv.2505.12617](https://doi.org/10.48550/arXiv.2505.12617)
 
